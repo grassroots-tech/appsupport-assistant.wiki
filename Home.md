@@ -22,4 +22,3 @@ The companion tool **appsupport-assistant** (this repo) searches these pages and
 - Every runbook entry follows **Symptom → Check → Fix → Prevent**.
 - Commands assume `kubectl` is pointed at the dev cluster and the namespace is `gtm`.
 - No secrets, IPs or account IDs go in this wiki. It is public.
-
